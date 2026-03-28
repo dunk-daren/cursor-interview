@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="One-page Cursor enterprise sales interview cheat sheet." />
+  <title>Cursor Enterprise — Cheat Sheet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="cheat-sheet.css" />
+</head>
+<body class="cheat-body">
+  <article class="cheat-sheet" aria-label="One page cheat sheet">
+    <header class="cheat-top">
+      <h1>Cursor — Enterprise cheat sheet</h1>
+      <p class="cheat-links">
+        <a href="index.html">Full guide</a>
+        · <a href="https://cursor.com/docs/enterprise">cursor.com/docs/enterprise</a>
+        · <a href="https://trust.cursor.com/">Trust Center</a>
+      </p>
+    </header>
+
+    <div class="cheat-grid">
+      <section class="cheat-box full-width">
+        <h2>Elevator</h2>
+        <p class="cheat-elevator">
+          AI-native IDE. Enterprise pitch = <strong>governed, measurable AI-assisted development at scale</strong> — not “smarter autocomplete.” Meet devs in the IDE; give Security/IT policy, compliance artifacts, and admin APIs.
+        </p>
+      </section>
+
+      <section class="cheat-box">
+        <h2>Problems you name</h2>
+        <ul>
+          <li><strong>Shadow AI</strong> — unapproved tools, no policy or visibility.</li>
+          <li><strong>Trust gap</strong> — need SOC 2, DPA, audits, clear data flows.</li>
+          <li><strong>Scale</strong> — SSO, SCIM, spend controls, chargeback reporting.</li>
+        </ul>
+      </section>
+
+      <section class="cheat-box">
+        <h2>Teams vs Enterprise</h2>
+        <ul>
+          <li><strong>Teams:</strong> centralized billing, SSO, team rules, core admin.</li>
+          <li><strong>Enterprise:</strong> SCIM, audit logs, billing groups, service accounts, deeper analytics (conversation insights, AI code tracking API), Cursor Blame, tighter access (CLI / Cloud Agents / analytics / BYOK), marketplace SCIM gating.</li>
+        </ul>
+        <p class="cheat-mini">Verify current matrix before interviews — docs change.</p>
+      </section>
+
+      <section class="cheat-box">
+        <h2>Pillars (keywords)</h2>
+        <ul>
+          <li><strong>Security</strong> — SOC 2 Type II, Trust Center, DPA, Privacy Mode (zero retention w/ providers), TLS, encryption, pen test.</li>
+          <li><strong>Identity</strong> — SSO SAML/OIDC; SCIM (Ent); MDM patterns.</li>
+          <li><strong>Governance</strong> — Privacy Mode + rules enforced, sandbox, models/MCP, repo blocklist, hooks.</li>
+          <li><strong>FinOps / visibility</strong> — spend limits, billing groups, pooled usage, analytics, insights, AI code tracking (Ent).</li>
+          <li><strong>Ops</strong> — service accounts, admin API, audit logs, SIEM.</li>
+          <li><strong>Commercial</strong> — priority support, MSA/DPA.</li>
+        </ul>
+      </section>
+
+      <section class="cheat-box">
+        <h2>Buyers (lead with…)</h2>
+        <ul>
+          <li><strong>CISO</strong> — data flows, certs, auditability, enforceable controls.</li>
+          <li><strong>VP Eng</strong> — velocity + visibility (analytics, insights, coaching).</li>
+          <li><strong>Procurement</strong> — predictability, billing groups, MSA/DPA.</li>
+          <li><strong>Platform / IT</strong> — SSO, SCIM, admin API, service accounts.</li>
+        </ul>
+      </section>
+
+      <section class="cheat-box">
+        <h2>Discovery (pick 3–5)</h2>
+        <ul>
+          <li>How is AI tooling governed today — approved list, network, informal?</li>
+          <li>What does vendor review require: SOC 2, DPA, residency, pen test?</li>
+          <li>Where must code/prompts not be retained or trained on?</li>
+          <li>Provisioning: SCIM or manual? Who owns budget (prod vs security)?</li>
+          <li>What does “good” look like in 90 days — adoption, cycle time, incidents?</li>
+        </ul>
+      </section>
+
+      <section class="cheat-box">
+        <h2>Objections — one beat each</h2>
+        <ul>
+          <li><strong>Copilot / Microsoft</strong> — often both; differentiate depth of IDE/agent workflow + enterprise controls + analytics.</li>
+          <li><strong>Code in cloud</strong> — Privacy Mode + Trust Center + DPA; documented commitments.</li>
+          <li><strong>Security risk</strong> — ungoverned AI is the risk; position policy + sandbox + audit + restrictions.</li>
+          <li><strong>ROI</strong> — pair stories with analytics / insights / AI code tracking; ask what metrics they already trust.</li>
+          <li><strong>Price / pooled</strong> — spend limits, billing groups, Enterprise commercial levers (exact pricing TBD with AE).</li>
+        </ul>
+      </section>
+
+      <section class="cheat-box">
+        <h2>Talk track (4 beats)</h2>
+        <ul>
+          <li><strong>Frame</strong> — AI in the workflow with same rigor as production tools.</li>
+          <li><strong>Risk</strong> — data, identity, audit, spend → standardize vs shadow tools.</li>
+          <li><strong>Proof</strong> — SOC 2, DPA, Trust Center, enforceable admin controls.</li>
+          <li><strong>Outcome</strong> — measurable usage, governed agents, fits IdP + budgets.</li>
+        </ul>
+      </section>
+
+      <section class="cheat-box">
+        <h2>Metrics to tie to</h2>
+        <ul>
+          <li>Adoption (WAU, SSO coverage) · Flow (cycle time, lead time) · Governance (Privacy Mode enforced, audit) · Cost (billing groups vs budget).</li>
+        </ul>
+      </section>
+
+      <section class="cheat-box full-width">
+        <h2>Disclaimer</h2>
+        <p>Personal study notes — not official Cursor copy. Confirm features and commercial terms on <a href="https://cursor.com/docs/enterprise">cursor.com/docs</a> before customer-facing use.</p>
+      </section>
+    </div>
+  </article>
+</body>
+</html>
