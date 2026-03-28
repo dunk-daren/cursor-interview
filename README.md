@@ -48,7 +48,7 @@ cd "/Users/darendunkel/Documents/cursor-enterprise-interview-site"
 
 git init
 git branch -m main
-git add index.html cheat-sheet.html styles.css cheat-sheet.css README.md
+git add index.html cheat-sheet.html styles.css cheat-sheet.css main.js README.md .nojekyll
 git commit -m "Add enterprise interview prep site"
 
 git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
